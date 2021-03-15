@@ -1,1 +1,15 @@
-Welcome to the transportgo-agent wiki!
+Welcome to the TransportGo Agent wiki.
+
+The documentation can be navigated trough 3 different sections
+
+1. Architecture and design
+* [Project architecture](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Project-arhitecture)
+* Service architecture and folder structure
+* User stories
+
+2. Setup guide
+* Docker setup
+* Project setup
+
+3. Functionalities
+...
