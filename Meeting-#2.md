@@ -13,4 +13,5 @@
 
 - [x] Make initial user story list 
 - [x] Propose initial microservice architecture
+- [ ] Initialise project enviroment
 - [ ] start working on each microservice 
