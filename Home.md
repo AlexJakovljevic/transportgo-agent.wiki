@@ -8,8 +8,7 @@ The documentation can be navigated trough 3 different sections
 * [User stories](https://github.com/AlexJakovljevic/transportgo-agent/wiki/User-stories)
 
 2. Setup guide
-* Docker setup
-* Project setup
+* [Docker setup](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Docker-setup)
 
 3. Functionalities
 ...
