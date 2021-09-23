@@ -12,3 +12,6 @@ The documentation can be navigated trough 3 different sections
 
 3. Functionalities
 ...
+
+4. RabbitMQ
+* [RabbitMQ setup](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/RabbitMQ.png)
