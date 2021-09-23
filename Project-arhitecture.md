@@ -11,4 +11,4 @@ The main services that are developed as a part of this project are
 
 The overall architecture is represented within this picture
 
-![Microservices](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/Mikroservisi.png)
+![Microservices](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/Mikroservisi.jpeg)
