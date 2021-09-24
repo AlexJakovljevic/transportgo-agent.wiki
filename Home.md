@@ -17,3 +17,5 @@ The documentation can be navigated trough 3 different sections
 * [RabbitMQ setup](https://github.com/AlexJakovljevic/transportgo-agent/wiki/RabbitMQ)
 
 5. React
+
+6. Future improvements
