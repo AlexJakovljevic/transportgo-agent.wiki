@@ -6,7 +6,6 @@ The main services that are developed as a part of this project are
 * Company service - service for manipulating companies that use the application
 * Demand service - service for manipulating demands that customers can post
 * Vehicles service - service for manipulating vehicles that companies use
-* Message service - service for manipulating messages sent between entities
 * Offer service - service for manipulating offers sent to customers by companies
 
 The overall architecture is represented within this picture
