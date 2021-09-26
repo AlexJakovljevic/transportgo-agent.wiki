@@ -20,6 +20,6 @@ The issue is with RabbitMQ image which is `up` before it is actually `alive`. A 
 Also, we can stop the application with the following script:
 `docker-compose -f docker-compose.yml -f docker-compose.override.yml down`
 
-If we want to delete volumes, we need to add `-v` to previous script.
+If we want to delete volumes, we need to add `-v` to the previous script.
 
 ![docker](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/docker.jpg)
