@@ -8,4 +8,4 @@
 
 `docker-compose -f docker-compose.yml -f docker-compose.override.yml down`
 
-* image # kako to izgleda u dockeru
+![docker](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/docker.jpg)
