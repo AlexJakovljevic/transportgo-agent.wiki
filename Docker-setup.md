@@ -3,7 +3,6 @@ Following images are also used:
 [MongoDB Docker Image](https://hub.docker.com/_/mongo)
 [RabbitMQ Docker Image](https://hub.docker.com/_/rabbitmq)
 You can read more about them on their docker hubs.
-# Docker setup
 
 When Docker is started, navigate to the project folder and run the following script in order to build the application:
 
