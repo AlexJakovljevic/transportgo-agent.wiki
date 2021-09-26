@@ -18,4 +18,4 @@ The documentation can be navigated trough 3 different sections
 
 5. React
 
-6. Future improvements
+6. [Future improvements](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Future-Improvements)
