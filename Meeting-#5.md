@@ -12,5 +12,5 @@
 ## Tasks
 
 - [x] Finish majority of APIs
-- [ ] Start integrating of communication between the APIs
-- [ ] Start working on front end
+- [x] Start integrating of communication between the APIs
+- [x] Start working on front end
