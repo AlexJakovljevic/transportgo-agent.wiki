@@ -1,7 +1,5 @@
 # RabbitMQ
 
-![RabbitMQ exchange types](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/exchanges-topic-fanout-direct.png)
-
 ![RabbitMQ setup image](https://github.com/AlexJakovljevic/transportgo-agent/blob/master/imgdoc/RabbitMQ.png)
 
 [RabbitMQ official page](https://rabbitmq.com/)
