@@ -10,12 +10,9 @@ The documentation can be navigated trough 3 different sections
 2. Setup guide
 * [Docker setup](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Docker-setup)
 
-3. Functionalities
-...
-
-4. RabbitMQ
+3. RabbitMQ
 * [RabbitMQ setup](https://github.com/AlexJakovljevic/transportgo-agent/wiki/RabbitMQ)
 
-5. React
+4. React
 
-6. [Future improvements](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Future-Improvements)
+5. [Future improvements](https://github.com/AlexJakovljevic/transportgo-agent/wiki/Future-Improvements)
